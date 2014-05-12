@@ -9,4 +9,5 @@
 * [[Primer removal]]
 
 ## For contributors
+* [[How to contribute]]
 * [[Code & documentation standards]]
