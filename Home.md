@@ -3,6 +3,7 @@
 ## Introductory material
 * [[Getting started]]
 * [[Pipeline basics]]
+* [[Common experience & wisdom]]
 
 ## Advanced pipeline topics
 * [[Primer removal]]
