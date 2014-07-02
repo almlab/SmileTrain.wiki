@@ -5,6 +5,9 @@
 * [[Pipeline basics]]
 * [[Common experience & wisdom]]
 
+## Tutorials & how-tos
+* [[How to process a filtered QIIME fasta]]
+
 ## Advanced pipeline topics
 * [[Primer removal]]
 
