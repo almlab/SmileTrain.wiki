@@ -14,7 +14,7 @@ There is a script `SmileTrain/util/qiime_to_st_labels.py` that can do this for y
 
 `/path/to/SmileTrain/util/qiime_to_st_labels.py /path/to/lots_o_poo.fna > /path/to/q.fst`
 
-Take a look to see that `q.fst` looks the way you expect. Then you can get greengenes OTUs and some OTU tables by running
+Take a look to see that `q.fst` looks the way you expect. Get back on the head node, and then you can get greengenes OTUs and some OTU tables by running
 
 `/path/to/SmileTrain/otu_caller.py --dereplicate --index --ref_gg --otu_table`
 
