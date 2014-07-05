@@ -22,3 +22,6 @@ The `--all` is a shortcut for `--check --split --convert --primers --merge --dem
 
 ### From a fasta file
 If you are starting with a QIIME fasta file, you should read [[How to process a filtered QIIME fasta]].
+
+## It didn't work
+Oh gosh, that's a different topic: [[Troubleshooting]]
