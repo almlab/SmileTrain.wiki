@@ -13,12 +13,15 @@ You will definitely need to change the `username`, `tmp_directory`, `library`, a
 The `cluster` and `[Data]` lines are set up for use on coyote. If you are using a different cluster, you'll have to adjust those lines.
 
 ## Setting up your data
-### From raw Illumina data
+### From BMC-style raw Illumina data
 You'll need forward and reverse reads (I'll call them `for.fastq` and `rev.fastq`) in [Illumina 1.3-1.7 format](http://drive5.com/usearch/manual/quality_score.html), a barcode file (I'll call it `barcode.txt`; it should have lines with sample name and barcode separated by a tab), and the forward and reverse primer (I'll call them AAA and TTT).
 
 If you want to go all the way from your raw data to a reference-based OTU table using Greengenes, you'll just need to run `/path/to/SmileTrain/otu_caller.py -f for.fastq -r rev.fastq -p AAA -q TTT -b barcode.txt --all -n 10`.
 
 The `--all` is a shortcut for `--check --split --convert --primers --merge --demultiplex --qfilter --dereplicate --index --ref_gg`. The `-n 10` means that the early steps (converting fastq format through quality filtering) will be performed in parallel on 10 nodes. The number of nodes you pick should be decided from a balance between job submission overhead and pure computational time needed.
+
+### From Illumina 1.8 format
+This is just the same as the above pipeline except that you don't need `--convert`, since you are already in the right file format. For example, if you want to map to Greengenes and make an OTU table, call `/path/to/SmileTrain/otu_caller.py -f for.fastq -r rev.fastq -p AAA -q TTT -b barcode.txt -n 10 --split --primers --merge --demultiplex --qfilter --dereplicate --index --ref_gg --otu_table`.
 
 ### From a fasta file
 If you are starting with a QIIME fasta file, you should read [[How to process a filtered QIIME fasta]].
