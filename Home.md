@@ -6,6 +6,7 @@
 * [[Common experience & wisdom]]
 
 ## Tutorials & how-tos
+* [[How to get Greengenes taxonomies]]
 * [[How to process a filtered QIIME fasta]]
 
 ## Advanced pipeline topics
