@@ -12,6 +12,9 @@ A template is provided in the repository as `user.cfg.template`. You will defini
 
 The `cluster` and `[Data]` lines are set up for use on coyote. If you are using a different cluster, you'll have to adjust those lines.
 
+## Getting the right version of python
+SmileTrain depends on some features of python that are specific to certain versions. You'll need python 2.7 (2.7.3 is the development version). You can see which version of python you are using by default by issuing `python --version`. If the version if not 2.7, you'll need to change it. On a cluster, this might mean manually calling `module load python/2.7.3` and/or adding that command to your `~/.bashrc`.
+
 ## Setting up your data
 ### From BMC-style raw Illumina data
 You'll need forward and reverse reads (I'll call them `for.fastq` and `rev.fastq`) in [Illumina 1.3-1.7 format](http://drive5.com/usearch/manual/quality_score.html), a barcode file (I'll call it `barcode.txt`; it should have lines with sample name and barcode separated by a tab), and the forward and reverse primer (I'll call them AAA and TTT).
