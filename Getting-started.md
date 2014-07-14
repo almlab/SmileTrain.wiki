@@ -29,5 +29,8 @@ This is just the same as the above pipeline except that you don't need `--conver
 ### From a fasta file
 If you are starting with a QIIME fasta file, you should read [[How to process a filtered QIIME fasta]].
 
+### Barcode mapping
+The barcode mapping file is tab-delimited and has format `sample    barcode`, for example, `donor1_day1    ACGT`. Every sample-barcode combination goes on its own row. No headers por favor.
+
 ## It didn't work
 Oh gosh, that's a different topic: [[Troubleshooting]]
