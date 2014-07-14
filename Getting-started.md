@@ -6,9 +6,9 @@ Right now the Smile Train is not bundled as a package or anything, so you'll hav
 For example, if you are placing into `~/lib`, you should `cd ~/lib` and then `git clone https://github.com/almlab/SmileTrain.git`. (You can also get that https address from the main repository webpage.)
 
 ## Editing user.cfg
-Before trying to run any of the scripts, you need to edit `user.cfg`. This file tells the SmileTrain scripts where to place temporary job submission scripts, where to look for the other scripts, etc.
+Before trying to run any of the scripts, you need to create a `user.cfg`. This file tells the SmileTrain scripts where to place temporary job submission scripts, where to look for the other scripts, etc.
 
-You will definitely need to change the `username`, `tmp_directory`, `library`, and `bashrc` lines. (Make sure the `tmp_directory` folder exists!) The `queue` you pick will depend on your needs. (You can learn about the queues on your compute cluster with the obscure command `qmgr -c 'p s'` or the less informative `qstat -Q`.) You can point to my `usearch`, or you can download your own copy.
+A template is provided in the repository as `user.cfg.template`. You will definitely need to change the `username`, `tmp_directory`, `library`, and `bashrc` lines. (Make sure the `tmp_directory` folder exists!) The `queue` you pick will depend on your needs. (You can learn about the queues on your compute cluster with the obscure command `qmgr -c 'p s'` or the less informative `qstat -Q`.) You can point to my `usearch`, or you can download your own copy.
 
 The `cluster` and `[Data]` lines are set up for use on coyote. If you are using a different cluster, you'll have to adjust those lines.
 
