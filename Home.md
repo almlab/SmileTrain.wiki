@@ -2,6 +2,7 @@
 
 ## Introductory material
 * [[Getting started]]
+* [[Pipeline overview]]
 * [[Pipeline basics]]
 * [[Common experience & wisdom]]
 
