@@ -8,3 +8,6 @@ Use [pull requests](https://help.github.com/articles/using-pull-requests). This 
 * Make a pull request, asking for others to review your code and allow it to be submitted.
 
 So help us jebus, you should have unit tests.
+
+## See also
+* [[Adding support for new clusters]]
