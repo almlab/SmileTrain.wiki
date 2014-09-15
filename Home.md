@@ -17,3 +17,4 @@
 ## For contributors
 * [[How to contribute]]
 * [[Code & documentation standards]]
+* [[Adding support for new clusters]]
