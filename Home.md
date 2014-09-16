@@ -5,6 +5,7 @@
 * [[Pipeline overview]]
 * [[Pipeline basics]]
 * [[Common experience & wisdom]]
+* [[Common mistake & gotchas]]
 
 ## Tutorials & how-tos
 * [[Converting 3-file input to 2-file input]]
