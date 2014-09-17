@@ -31,5 +31,19 @@ Looks like I had it right!
 ## Check your fastq quality
 How far out do you have good quality reads? `tools/fastq_quality_report.py foo.fastq` will give a horizontal boxplot showing the distribution of qualities at each position along the reads.
 
+For example, here I'm looking at some reads that are 250 bp long. They look OK at the beginning but pretty bad at the end.
+
+    $ ~/lib/SmileTrain/tools/fastq_quality_report.py for.fastq  
+    |"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJ|
+    |                            ---=0=       | 1
+    |                            ---=0=       | 2
+    |                               -0=       | 3
+    |                               -0=       | 4
+    ...
+    | ===============================0====    | 247
+    | ==============================0=====    | 248
+    | ==============================0=====    | 249
+    | 0=============                          | 250
+
 ## Check the read length distribution
 At any point in processing, you might wonder about the read length distribution. `tools/read_length_distribution.py --fasta foo.fasta` or `--fastq foo.fastq` will tell you how many reads are of each length.
