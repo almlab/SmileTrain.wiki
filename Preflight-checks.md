@@ -12,6 +12,22 @@ You can use `path/to/SmileTrain/tools/check_barcodes.py foo.fastq barcodes.txt` 
 ## Check for primers
 You should check that your primer actually appears in your fastq, but the first few reads tend to be of poor quality. `tools/check_primers.py foo.fastq ACGTACGT` will look through every Nth entry in `foo.fastq` for the primer `ACGTACGT` and tell you about the success rate. If you can't find it, you might consider reverse-complementing the primer. (`tools/reverse_complement.py --seq ACGTACGT` would help there.)
 
+Here's an example where I wanted to double-check if I had a primer or its reverse complement:
+
+    $ ~/lib/SmileTrain/tools/check_primers.py for.fastq TGGTCGTGCCAGCMGCCGCGGTAA
+    of 25000 entries, taking ~0.0001, or every 10-th
+    Primer removal:
+    3070 successes and 2193 failures (58% success rate)
+    2.222471 seconds elapsed
+
+    $ ~/lib/SmileTrain/tools/check_primers.py --reverse_complement for.fastq TGGTCGTGCCAGCMGCCGCGGTAA
+    of 25000 entries, taking ~0.0001, or every 10-th
+    Primer removal:
+    0 successes and 2500 failures (0% success rate)
+    1.660770 seconds elapsed
+
+Looks like I had it right!
+
 ## Check your fastq quality
 How far out do you have good quality reads? `tools/fastq_quality_report.py foo.fastq` will give a horizontal boxplot showing the distribution of qualities at each position along the reads.
 
