@@ -3,6 +3,26 @@ Before you start processing your data, you might try a couple things. Imagine yo
 ## Check the fastq format
 SmileTrain requires files to be in Illumina 1.8 format. You can check the filetype with `path/to/SmileTrain/check_format.py foo.fastq`. If the file is in Illumina 1.3 format, you'll need to use `convert_fastq.py` to change format.
 
+## Check the read length distribution
+At any point in processing, you might wonder about the read length distribution. `tools/read_length_distribution.py --fasta foo.fasta` or `--fastq foo.fastq` will tell you how many reads are of each length.
+
+## Check your fastq quality
+How far out do you have good quality reads? `tools/fastq_quality_report.py foo.fastq` will give a horizontal boxplot showing the distribution of qualities at each position along the reads.
+
+For example, here I'm looking at some reads that are 250 bp long. They look OK at the beginning but pretty bad at the end.
+
+    $ ~/lib/SmileTrain/tools/fastq_quality_report.py for.fastq  
+    |"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJ|
+    |                            ---=0=       | 1
+    |                            ---=0=       | 2
+    |                               -0=       | 3
+    |                               -0=       | 4
+    ...
+    | ===============================0====    | 247
+    | ==============================0=====    | 248
+    | ==============================0=====    | 249
+    | 0=============                          | 250
+
 ## Check for intersection
 If you plan on merging forward and reverse reads, you might want to check that the forward and reverse reads intersect, that is, that there are matching forward and reverse reads. Try `path/to/SmileTrain/check_intersect.py forward.fastq reverse.fastq`.
 
@@ -27,23 +47,3 @@ Here's an example where I wanted to double-check if I had a primer or its revers
     1.660770 seconds elapsed
 
 Looks like I had it right!
-
-## Check your fastq quality
-How far out do you have good quality reads? `tools/fastq_quality_report.py foo.fastq` will give a horizontal boxplot showing the distribution of qualities at each position along the reads.
-
-For example, here I'm looking at some reads that are 250 bp long. They look OK at the beginning but pretty bad at the end.
-
-    $ ~/lib/SmileTrain/tools/fastq_quality_report.py for.fastq  
-    |"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJ|
-    |                            ---=0=       | 1
-    |                            ---=0=       | 2
-    |                               -0=       | 3
-    |                               -0=       | 4
-    ...
-    | ===============================0====    | 247
-    | ==============================0=====    | 248
-    | ==============================0=====    | 249
-    | 0=============                          | 250
-
-## Check the read length distribution
-At any point in processing, you might wonder about the read length distribution. `tools/read_length_distribution.py --fasta foo.fasta` or `--fastq foo.fastq` will tell you how many reads are of each length.
