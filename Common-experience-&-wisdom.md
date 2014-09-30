@@ -7,7 +7,7 @@ Some things to keep in mind here are:
 * What do your qualities look like? The BMC data includes a file ``...fastqc_report.html`` that shows how the quality of the read depends on nucleotide position.
 * For MiSeq, you should be mostly in the green up to about 100 nucleotides.
 
-## Santity checks
+## Sanity checks
 
 ### After removing primers
 * What fraction of your total reads were dropped?
