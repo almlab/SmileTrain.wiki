@@ -8,7 +8,7 @@ TACGGAGGGTCCGAGCGTTAATCGGAATTACTGGGCGTAAAGCGTACGTAGGTGGTTTGTTAAGTTGGATGTGAAAGCCC
 This is a quality-filtered QIIME fasta file. The first line identifies the sample name (806rcbc0), the ID for this read in that sample (the 0 after the _), and a whole bunch of other information. The second line is the actual sequence.
 
 ### What the SmileTrain can do
-Before boarding the Smile Train, you'll need to create a file `q.fst` that has usearch-style labels. For this example, it would look like `>sample=806rcbc0;0`.
+Before boarding the Smile Train, you'll need to create a file `q.fst` that has usearch-style labels (`>sample=sample_name;X` where `X` means that this is the X-th read in sample `sample_name`). For this example, it would look like `>sample=806rcbc0;0`. The next read from this sample will have an ID line `>sample=806rcbc0;1`.
 
 There is a script `SmileTrain/util/qiime_to_st_labels.py` that can do this for you! Make sure you are not on the head node (maybe `qsub -I`) and then run
 
