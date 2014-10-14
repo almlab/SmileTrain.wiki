@@ -15,6 +15,7 @@
 
 ## Advanced pipeline topics
 * [[Primer removal]]
+* [[Sequence tables]]
 
 ## For contributors
 * [[How to contribute]]
