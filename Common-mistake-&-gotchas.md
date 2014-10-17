@@ -1,3 +1,11 @@
+## Python `OSError`
+
+If python throws an error like
+
+    OSError: [Errno 2] No such file or directory: '/path/to/your_tmp_directory/tmpXXXXX.sh'
+
+then double-check to make sure the directory `/path/to/your_tmp_directory` actually exists!
+
 ## Python `ImportError`
 If python throws an error like
 
