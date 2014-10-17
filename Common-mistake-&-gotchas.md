@@ -1,3 +1,15 @@
+## Python `ImportError`
+If python throws an error like
+
+    Traceback (most recent call last):
+      File "path/to/SmileTrain/otu_caller.py", line 12, in <module>
+        import check_fastq_format
+      File "/path/to/SmileTrain/check_fastq_format.py", line 11, in <module>
+        from Bio import SeqIO
+    ImportError: No module named Bio
+
+it means you, as a user, need to have biopython available. For coyote users, you might need `module add biopython`.
+
 ## usearch errors
 
 If usearch throws an error like
