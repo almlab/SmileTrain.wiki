@@ -1,6 +1,7 @@
 # SmileTrain: an Alm lab 16S processing pipeline
 
 ## Introductory material
+* [[What is Smile Train?]]
 * [[Getting started]]
 * [[Pipeline overview]]
 * [[Pipeline basics]]
