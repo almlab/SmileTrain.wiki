@@ -1,0 +1,1 @@
+A series of scripts that does 16S data processing. The main pipeline script `otu_caller.py` will submit jobs to a cluster and call usearch to execute all steps in a basic pipeline.
