@@ -8,6 +8,7 @@
 * [[Common mistake & gotchas]]
 
 ## Tutorials & how-tos
+* [[Example workflows]]
 * [[Preflight checks]]
 * [[Converting 3-file input to 2-file input]]
 * [[How to get Greengenes taxonomies]]
