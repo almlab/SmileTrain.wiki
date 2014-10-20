@@ -31,6 +31,28 @@ Before doing anything, you should check that your data is in an acceptable input
 ## Splitting FASTQs
 Primer removal and quality filtering are both embarrassingly parallel computing tasks: every FASTQ entry can be processed independent of all the others. The pipeline might split up the FASTQ files to utilize all available CPUs for this part of the job.
 
+
+## Merging reads
+
+Forward and reverse reads that came from the same molecule should have the same sequence ID. If they are long enough to overlap, they can be *intersected* or *merged*. In some cases, the merged read allows improved confidence of nucleotide values in the middle of the read where qualities are typically most poor.
+
+The pipeline currently merges reads by calling usearch's `-fastq_mergepairs` command.
+
+usearch spits out the statistics about how well your merging went, for example::
+
+    1160817  Pairs                                    
+    1020386  Converted (87.9%)
+    292408  Exact overlaps (25.19%)
+    140422  Not aligned (12.10%)
+    4671  Gaps
+    6311260  Mismatches
+    3327666  Fwd errs
+    2983594  Rev errs
+    9  Staggered
+
+The usearch page has a [decent explanation](http://www.drive5.com/usearch/manual/merge_pair.html) of quality scores of merged reads.
+
+
 ## Removing primers
 The input entry above was from a run with primer sequence
 
@@ -46,26 +68,6 @@ The input entry above was from a run with primer sequence
 The primer ended on the nucleotide just below the ``#`` on the previous line, so that's where the trimmed begins.
 
 See also: [Removing primers]
-
-## Merging reads
-
-Forward and reverse reads that came from the same molecule should have the same sequence ID. If they are long enough to overlap, they can be *intersected* or *merged*. In some cases, the merged read allows improved confidence of nucleotide values in the middle of the read where qualities are typically most poor.
-
-The pipeline currently supports merging with usearch. It should aim to also use Sonia's SHE-RA.
-
-usearch spits out the statistics about how well your merging went, for example::
-
-    1160817  Pairs                                    
-    1020386  Converted (87.9%)
-    292408  Exact overlaps (25.19%)
-    140422  Not aligned (12.10%)
-    4671  Gaps
-    6311260  Mismatches
-    3327666  Fwd errs
-    2983594  Rev errs
-    9  Staggered
-
-The usearch page has a [decent explanation](http://www.drive5.com/usearch/manual/merge_pair.html) of quality scores of merged reads.
 
 ## Demultiplexing
 Every forward and reverse read has a barcode associated with it. If a read doesn't match a known barcode, that read should be thrown out. If a barcode matches a known barcode, the read is assigned to that sample.
