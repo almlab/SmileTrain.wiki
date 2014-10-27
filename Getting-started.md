@@ -5,6 +5,14 @@ Right now the Smile Train is not bundled as a package or anything, so you'll hav
 
 For example, if you are placing into `~/lib`, you should `cd ~/lib` and then `git clone https://github.com/almlab/SmileTrain.git`. (You can also get that https address from the main repository webpage.)
 
+## Get SmileTrain on your Python path
+Because SmileTrain is not yet a package, simply cloning it into some directory doesn't tell Python where to look for it. To function, the top directory of SmileTrain needs to be on your [Python path](https://docs.python.org/2/using/cmdline.html#environment-variables). For example, if SmileTrain is in `/path/to/lib/SmileTrain`, you might want to add this file to your `.bashrc`:
+
+    export PYTHONPATH=$PYTHONPATH:/path/to/lib
+
+## Getting usearch
+Get a personal copy of usearch (at least version 7) from the [Drive5 website](http://www.drive5.com/usearch/download.html). It's free. SmileTrain will call usearch to execute the more complicated steps in the pipeline (merging, alignment, and some clustering).
+
 ## Editing user.cfg
 Before trying to run any of the scripts, you need to create a `user.cfg`. This file tells the SmileTrain scripts where to place temporary job submission scripts, where to look for the other scripts, etc.
 
