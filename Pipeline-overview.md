@@ -6,6 +6,7 @@
 * Remove primers
 * Quality filter (depends on removed primers fastq)
 * Dereplicate (depends on quality filtered fasta)
+* ?? demultiplex
 * Make an index file (depends on dereplicated fasta and quality-filtered fasta)
 * Make a sequence table (depends on quality filtered fasta)
 
