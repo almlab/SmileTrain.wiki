@@ -18,7 +18,7 @@
 ## Advanced pipeline topics
 * [[Primer removal]]
 * [[Sequence tables]]
-* [[Translating output of dbOTUcaller into QIIME format for oligotyping analysis with q2oligo]]
+* [[Translating output for oligotyping analysis]]
 
 ## For contributors
 * [[How to contribute]]
