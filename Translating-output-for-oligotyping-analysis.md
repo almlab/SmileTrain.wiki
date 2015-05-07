@@ -21,6 +21,7 @@ Then run the rest of the analysis with the QIIME and q2oligo scripts:
      python ~/lib/q2oligo/q2oligo.py unique.dbOTU.ng.fasta.taxonomy_dir/unique.dbOTU.ng_tax_assignments.txt eq.otus.list 'Crenothrix'
 
      filter_fasta.py -f test.qiimeize.seqs.fa -m Crenothrix_otu_map.txt -o Crenothrix.fasta
+
      python ~/lib/q2oligo/stripMeta.py Crenothrix.fasta Crenothrix_stripped.fasta
 
 
