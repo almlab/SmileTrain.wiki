@@ -1,4 +1,4 @@
-To transform the data into a format compatible with QIIME and the q2oligo pipeline set-up to be used by oligotyping, do the following commands after running SmileTrain with the dbc pipeline. As always, make sure your dbOTUcaller is up to date.
+To transform the data into a format compatible with QIIME and the [q2oligo](https://github.com/jfmeadow/q2oligo) pipeline set-up to be used by [oligotyping](https://github.com/meren/oligotyping), do the following commands after running SmileTrain with the dbc pipeline. As always, make sure your dbOTUcaller is up to date.
 
 I'm assuming you did the SmileTrain/dbc pipeline, so you have the following output files:
 unique.f0.mat 
